@@ -1,0 +1,11 @@
+{% extends "layout.html" %}
+
+{% block body%}
+
+    <ul>
+        {% for name in registerants %}
+            <li>{{ name }} is registered for {{ registerants[name] }}</li>
+        {% endfor%}
+    </ul
+
+{% endblock %}
